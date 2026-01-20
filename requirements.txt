@@ -1,0 +1,59 @@
+# --- Core HTTP & utilities ---
+requests>=2.31
+urllib3>=2.0
+certifi
+idna
+six
+
+# --- Voice & Assistant ---
+SpeechRecognition>=3.10
+sounddevice>=0.4.6
+pyttsx3>=2.90
+pywhatkit>=5.4
+pyjokes>=0.6.0
+wolframalpha>=5.0
+
+# --- Search & Knowledge ---
+wikipedia>=1.4.0
+beautifulsoup4>=4.12
+soupsieve
+
+# --- System & Automation ---
+psutil>=5.9
+PyAutoGUI>=0.9.54
+PyGetWindow
+PyRect
+PyScreeze
+PyTweening
+MouseInfo
+pyperclip
+
+# --- Location & Weather ---
+geocoder
+geopy
+geographiclib
+pytz
+
+# --- Google APIs (Calendar etc.) ---
+google-api-python-client>=2.100
+google-auth
+google-auth-oauthlib
+google-auth-httplib2
+google-api-core
+googleapis-common-protos
+httplib2
+oauthlib
+requests-oauthlib
+rsa
+pyasn1
+pyasn1-modules
+
+# --- Parsing & Data ---
+lxml
+xmltodict
+protobuf>=4.23
+numpy>=1.23
+Pillow>=9.0
+
+# --- Selenium (optional feature) ---
+selenium>=4.15
